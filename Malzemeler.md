@@ -12,10 +12,10 @@ Bu dosya, **DIY FFB Yarış Direksiyonu** projesinin mekanik şasisi, aktarım o
 | **BTS7960B 43A Motor Sürücü Kartı** | 1 | Çift motoru sürmek için yüksek akımlı H-Bridge sürücü | [Robolink Market](https://www.robolinkmarket.com/bts7960b-43a-motor-surucu-karti) |
 | **RS775 DC Motor 12V 15000Rpm** | 2 | FFB (Kuvvet Geri Bildirimi) tahrik motorları | [Robolink Market](https://www.robolinkmarket.com/rs775-dc-motor-12v-15000rpm) |
 | **Döner Enkoder (Optik Sensör + Disk)** | 1 | Direksiyon açı ölçümü (Eski yazıcılardan sökülebilir) | *Yerel / Hurda Parça* |
-| **4.7 Ohm Direnç** | 2 | Enkoder A ve B faz hatları için 5V pull-up direnci | *Elektronikçiler* |
-| **10K Döner Potansiyometre** | 3 | Gaz, fren ve debriyaj pedalları eksen okuma | *Elektronikçiler* |
-| **Basmalı Düğme & Açma/Kapama Anahtarı** | - | Direksiyon butonları ve sistem güç kontrolü | *Elektronikçiler* |
-| **ATX Bilgisayar Güç Kaynağı** | 1 | Motor sürücü ve DC motorlar için 12V güç kaynağı | *Bilgisayarcılar* |
+| **4.7 Ohm Direnç** | 2 | Enkoder A ve B faz hatları için 5V pull-up direnci | [Robolink Market]([https://www.robolinkmarket.com/rs775-dc-motor-12v-15000rpm](https://www.robolinkmarket.com/1-4w-4k7-direnc-paketi-10-adet) |
+| **10K Döner Potansiyometre** | 3 | Gaz, fren ve debriyaj pedalları eksen okuma | [Robolink Market](https://www.robolinkmarket.com/10k-potansiyometre) |
+| **Basmalı Düğme & Açma/Kapama Anahtarı** | - | Direksiyon butonları ve sistem güç kontrolü | [Robolink Market]([https://www.robolinkmarket.com/10k-potansiyometre](https://www.robolinkmarket.com/ic-133a-yuvarlak-isiksiz-anahtar-on-off-2p) |
+| **ATX Bilgisayar Güç Kaynağı** | 1 | Motor sürücü ve DC motorlar için 12V güç kaynağı |  [Robolink Market]([https://www.robolinkmarket.com/10k-potansiyometre](https://www.robolinkmarket.com/12v-10a-metal-kasa-adaptor) |
 
 ---
 
