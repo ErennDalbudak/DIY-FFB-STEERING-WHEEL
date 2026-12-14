@@ -1,4 +1,4 @@
-<img width="180" alt="WhatsApp Image 2026-12-14 at 14 56 16" src="https://github.com/user-attachments/assets/70a5b2d3-5294-42c0-8a2e-088628345e63" />
+<img width="150" alt="WhatsApp Image 2026-12-14 at 14 56 16" src="https://github.com/user-attachments/assets/70a5b2d3-5294-42c0-8a2e-088628345e63" />
 
 <img width="250" alt="WhatsApp Image 2026-12-14 at 14 52 14" src="https://github.com/user-attachments/assets/6233cd65-664f-4174-a173-65dd0be77bdc" />
 
