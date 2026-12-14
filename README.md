@@ -1,7 +1,6 @@
 
-<img width="1536" height="2048" alt="WhatsApp Image 2026-12-14 at 14 52 14" src="https://github.com/user-attachments/assets/6233cd65-664f-4174-a173-65dd0be77bdc" />
+<img width="250" alt="WhatsApp Image 2026-12-14 at 14 52 14" src="https://github.com/user-attachments/assets/6233cd65-664f-4174-a173-65dd0be77bdc" />
 
-<img width="941" height="1672" alt="WhatsApp Image 2026-12-14 at 14 52 13" src="https://github.com/user-attachments/assets/caf5b027-ad90-4b6e-87fe-6494d3150b0b" />
 
 
 # DIY FFB (Force Feedback) Yarış Direksiyonu
