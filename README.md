@@ -35,9 +35,14 @@ Proje üç ana donanım katmanından oluşur:
 ## Repo Yapısı
 
 ```text
-├── yazilimlar/          # Yapılandırma arayüzü, Arduino firmware (.hex), XLoader ve WheelCheck araçları
-├── INSTALLATION.md      # Adım adım malzeme listesi, devre kurulumu, yazılım yükleme ve kalibrasyon rehberi
+├── 3D-Models/           # Direksiyon, pedal ve mekanik parçalar için 3B baskı (STL/CAD) dosyaları
+├── Electronics/         # Devre şemaları, pin bağlantı diyagramları ve elektronik çizimler
+├── Images/              # Proje görselleri, montaj fotoğrafları ve yazılım ekran görüntüleri
+├── software/            # Yapılandırma arayüzü, Arduino firmware, XLoader ve WheelCheck araçları
+├── INSTALLATION.md      # Adım adım devre kurulumu, yazılım yükleme ve kalibrasyon rehberi
+├── Malzemeler.md        # Proje için gerekli tüm donanım, sensör ve bağlantı elemanları listesi
 └── README.md            # Proje genel bakış ve dokümantasyonu
+
 ```
 
 ---
